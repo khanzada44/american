@@ -80,21 +80,27 @@ export default function Footer() {
           <div>
             <p className={heading}>Contact Our Team</p>
             <ul role="list" className={`${list} mb-5`}>
-              <li>
+              <li className="flex gap-[6px]">
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="mt-0.5 size-[18px] fill-[#c9a56a]"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z" /></svg>
                 <Link href={`mailto:${site.email}`} className={link}>
                   {site.email}
                 </Link>
               </li>
-              <li>
+              <li className="flex gap-[6px]">
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="mt-0.5 size-[18px] fill-[#c9a56a]"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" /></svg>
                 <Link href={`tel:${site.phoneHref}`} className={link}>
-                  {site.phone}
+                  {site.phone},
                 </Link>
-                <br />
                 <Link href={`tel:${site.phoneHref}`} className={link}>
                   {site.phone_2}
                 </Link>
-              </li>
-              <li>{site.address}</li>
+              </li >
+
+              <li className="flex gap-[6px]">
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="mt-0.5 size-[18px] fill-[#c9a56a]">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
+                </svg>
+                {site.address}</li>
             </ul>{' '}
             <button type="button" data-open-lead="" className={buttonClass({ variant: 'light', size: 'sm' })}>
               Plan Your Book
