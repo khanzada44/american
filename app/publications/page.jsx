@@ -348,7 +348,7 @@ export default function PublicationsPage() {
                         aria-label="Show HOW BUILD A FUTURE"
                       >
                         <Image
-                          src="/assets/images/books/cover-06.webp"
+                          src="/assets/images/books/cover-06.jpg"
                           width="440"
                           height="660"
                           alt=""
@@ -365,7 +365,7 @@ export default function PublicationsPage() {
                         aria-label="Show Bloom Through the Pain"
                       >
                         <Image
-                          src="/assets/images/books/cover-20.webp"
+                          src="/assets/images/books/cover-20.jpg"
                           width="440"
                           height="660"
                           alt=""
@@ -416,7 +416,7 @@ export default function PublicationsPage() {
                         aria-label="Show HOW BUILD A FUTURE"
                       >
                         <Image
-                          src="/assets/images/books/cover-25.webp"
+                          src="/assets/images/books/book-6.png"
                           width="440"
                           height="660"
                           alt=""
@@ -2368,7 +2368,7 @@ export default function PublicationsPage() {
                       aria-label="View BENCH PRESS: Volume One"
                     >
                       <Image
-                        src="/assets/images/books/cover-18.webp"
+                        src="/assets/images/books/cover-20.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -2432,7 +2432,7 @@ export default function PublicationsPage() {
                   <li>
                     <button type="button" className="pc-thumb" data-pc-open="06" aria-label="View HOW BUILD A FUTURE">
                       <Image
-                        src="/assets/images/books/cover-06.webp"
+                        src="/assets/images/books/cover-06.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -2498,7 +2498,7 @@ export default function PublicationsPage() {
                       aria-label="View Bloom Through the Pain"
                     >
                       <Image
-                        src="/assets/images/books/cover-20.webp"
+                        src="/assets/images/books/cover-20.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -2552,7 +2552,7 @@ export default function PublicationsPage() {
                   <li>
                     <button type="button" className="pc-thumb" data-pc-open="24" aria-label="View SIX SHORT STORIES">
                       <Image
-                        src="/assets/images/books/cover-24.webp"
+                        src="/assets/images/books/cover-24.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -2659,7 +2659,7 @@ export default function PublicationsPage() {
                     <span className="pc-row__no">01</span>
                     <span className="pc-row__thumb" aria-hidden="true">
                       <Image
-                        src="/assets/images/books/cover-06.webp"
+                        src="/assets/images/books/cover-06.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -2692,7 +2692,7 @@ export default function PublicationsPage() {
                     <span className="pc-row__no">02</span>
                     <span className="pc-row__thumb" aria-hidden="true">
                       <Image
-                        src="/assets/images/books/cover-20.webp"
+                        src="/assets/images/books/cover-20.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -2791,7 +2791,7 @@ export default function PublicationsPage() {
                     <span className="pc-row__no">05</span>
                     <span className="pc-row__thumb" aria-hidden="true">
                       <Image
-                        src="/assets/images/books/cover-25.webp"
+                        src="/assets/images/books/book-6.png"
                         width="440"
                         height="660"
                         alt=""
@@ -3262,7 +3262,7 @@ export default function PublicationsPage() {
                     <span className="pc-row__no">20</span>
                     <span className="pc-row__thumb" aria-hidden="true">
                       <Image
-                        src="/assets/images/books/cover-18.webp"
+                        src="/assets/images/books/cover-20.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -3424,7 +3424,7 @@ export default function PublicationsPage() {
                     <span className="pc-row__no">25</span>
                     <span className="pc-row__thumb" aria-hidden="true">
                       <Image
-                        src="/assets/images/books/cover-24.webp"
+                        src="/assets/images/books/cover-24.jpg"
                         width="440"
                         height="660"
                         alt=""

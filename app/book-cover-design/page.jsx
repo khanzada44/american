@@ -158,7 +158,7 @@ export default function BookCoverDesignPage() {
             <figure className="cd-first__print" data-reveal="scale" style={{ '--d': '.1s' }}>
               <span className="cd-marks" aria-hidden="true" />
               <Image
-                src="/assets/images/books/cover-24.webp"
+                src="/assets/images/books/cover-24.jpg"
                 width="440"
                 height="660"
                 alt={`Cover of SIX SHORT STORIES by Patricia Stinson, published with ${site.name}`}
@@ -221,7 +221,7 @@ export default function BookCoverDesignPage() {
                   <Image data-auto-size="" width="440" height="660" src="/assets/images/books/cover-12.webp" alt="" loading="lazy" decoding="async" />
                 </span>
                 <span style={{ '--p': '50% 14%' }}>
-                  <Image data-auto-size="" width="440" height="660" src="/assets/images/books/cover-25.webp" alt="" loading="lazy" decoding="async" />
+                  <Image data-auto-size="" width="440" height="660" src="/assets/images/books/book-6.png" alt="" loading="lazy" decoding="async" />
                 </span>
                 <span style={{ '--p': '50% 16%' }}>
                   <Image data-auto-size="" width="440" height="660" src="/assets/images/books/cover-27.webp" alt="" loading="lazy" decoding="async" />
@@ -287,7 +287,7 @@ export default function BookCoverDesignPage() {
             <div className="cd-show__stage" data-reveal="scale" style={{ '--d': '.1s' }}>
               <figure className="cd-show__back cd-show__back--a">
                 <Image
-                  src="/assets/images/books/cover-25.webp"
+                  src="/assets/images/books/book-6.png"
                   width="440"
                   height="660"
                   alt="Cover of HOW BUILD A FUTURE by Robert Wallace"
@@ -310,7 +310,7 @@ export default function BookCoverDesignPage() {
                   <div className="book3d__back" />
                   <Image
                     className="book3d__cover"
-                    src="/assets/images/books/cover-20.webp"
+                    src="/assets/images/books/cover-20.jpg"
                     width="440"
                     height="660"
                     alt=""
@@ -320,7 +320,7 @@ export default function BookCoverDesignPage() {
                 <div className="book3d__shadow" />
               </div>
               <figure className="cd-show__loupe" aria-hidden="true">
-                <Image data-auto-size="" width="440" height="660" src="/assets/images/books/cover-20.webp" alt="" loading="lazy" decoding="async" />
+                <Image data-auto-size="" width="440" height="660" src="/assets/images/books/cover-20.jpg" alt="" loading="lazy" decoding="async" />
               </figure>
             </div>
           </div>

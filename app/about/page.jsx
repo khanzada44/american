@@ -357,7 +357,7 @@ export default function AboutPage() {
                     <div className="book3d__back" />
                     <Image
                       className="book3d__cover"
-                      src="/assets/images/books/cover-06.webp"
+                      src="/assets/images/books/cover-06.jpg"
                       width="440"
                       height="660"
                       alt={`Cover of HOW BUILD A FUTURE by Robert Wallace, published with ${site.name}`}

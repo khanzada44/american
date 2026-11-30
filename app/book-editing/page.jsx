@@ -483,7 +483,7 @@ export default function BookEditingPage() {
                   format, review method, included revision rounds, and final deliverables.
                 </p>
                 <div className="sv-receive__books" aria-hidden="true">
-                  <Image src="/assets/images/books/cover-25.webp" width="440" height="660" alt="" loading="lazy" />
+                  <Image src="/assets/images/books/book-6.png" width="440" height="660" alt="" loading="lazy" />
                   <Image src="/assets/images/books/cover-27.webp" width="440" height="660" alt="" loading="lazy" />
                   <Image src="/assets/images/books/cover-12.webp" width="440" height="660" alt="" loading="lazy" />
                 </div>

@@ -213,7 +213,7 @@ export default function HomePage() {
                   </li>
                   <li>
                     <button type="button" className="minibook" data-open-book="SIX SHORT STORIES">
-                      <Image loading="eager" src="/assets/images/books/cover-24.webp" width="440" height="660" alt="" />
+                      <Image loading="eager" src="/assets/images/books/cover-24.jpg" width="440" height="660" alt="" />
                       <span>
                         <b>SIX SHORT STORIES</b>
                         <small>Patricia Stinson</small>
@@ -241,7 +241,7 @@ export default function HomePage() {
                   </li>
                   <li>
                     <button type="button" className="minibook" data-open-book="BENCH PRESS">
-                      <Image loading="eager" src="/assets/images/books/cover-18.webp" width="440" height="660" alt="" />
+                      <Image loading="eager" src="/assets/images/books/cover-20.jpg" width="440" height="660" alt="" />
                       <span>
                         <b>BENCH PRESS</b>
                         <small>DAVID REISNER</small>

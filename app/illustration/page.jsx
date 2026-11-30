@@ -1187,7 +1187,7 @@ export default function IllustrationPage() {
                 <ul role="list">
                   <li>
                     <Image
-                      src="/assets/images/books/cover-20.webp"
+                      src="/assets/images/books/cover-20.jpg"
                       width="440"
                       height="660"
                       alt=""
@@ -1197,7 +1197,7 @@ export default function IllustrationPage() {
                   </li>
                   <li>
                     <Image
-                      src="/assets/images/books/cover-25.webp"
+                      src="/assets/images/books/book-6.png"
                       width="440"
                       height="660"
                       alt=""
@@ -1217,7 +1217,7 @@ export default function IllustrationPage() {
                   </li>
                   <li>
                     <Image
-                      src="/assets/images/books/cover-24.webp"
+                      src="/assets/images/books/cover-24.jpg"
                       width="440"
                       height="660"
                       alt=""

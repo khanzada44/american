@@ -101,6 +101,9 @@ export default function Footer() {
                   <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
                 </svg>
                 {site.address}</li>
+              {/* <li className="flex gap-[6px]">
+                The About page identifies the company with Houston, Texas, 700 Smith St, Houston, TX.
+                </li> */}
             </ul>{' '}
             <button type="button" data-open-lead="" className={buttonClass({ variant: 'light', size: 'sm' })}>
               Plan Your Book

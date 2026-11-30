@@ -20,8 +20,8 @@ const topRow = [
 ];
 
 const bottomRow = [
-  { src: '/assets/images/service-cover/alaukik-ke-saath-bada-hona-1.webp', alt: 'cover alaukik-ke-saath-bada-hona-1' },
-  { src: '/assets/images/service-cover/alaukik-ke-saath-bada-hona-2.webp', alt: 'cover alaukik-ke-saath-bada-hona-2' },
+  { src: '/assets/images/service-cover/alaukik-ke-saath-bada-hona-1.jpg', alt: 'cover alaukik-ke-saath-bada-hona-1' },
+  { src: '/assets/images/service-cover/alaukik-ke-saath-bada-hona-2.jpg', alt: 'cover alaukik-ke-saath-bada-hona-2' },
   { src: '/assets/images/service-cover/2.webp', alt: 'cover 2' },
   { src: '/assets/images/service-cover/11.webp', alt: 'cover 11' },
   { src: '/assets/images/service-cover/3.webp', alt: 'cover 3' },

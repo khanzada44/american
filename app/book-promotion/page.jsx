@@ -327,7 +327,7 @@ export default function BookPromotionPage() {
                   <div className="pm-announce__cover">
                     <Image
                       className=""
-                      src="/assets/images/books/cover-06.webp"
+                      src="/assets/images/books/cover-06.jpg"
                       width="440"
                       height="660"
                       alt={`Cover of HOW BUILD A FUTURE by Robert Wallace, published with ${site.name}`}
@@ -371,7 +371,7 @@ export default function BookPromotionPage() {
                       <span className="pm-post__k">Out now</span>{' '}
                       <Image
                         className="pm-post__cover"
-                        src="/assets/images/books/cover-20.webp"
+                        src="/assets/images/books/cover-20.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -563,7 +563,7 @@ export default function BookPromotionPage() {
               <div className="pm-reveal__art" aria-hidden="true">
                 <Image
                   className=""
-                  src="/assets/images/books/cover-25.webp"
+                  src="/assets/images/books/book-6.png"
                   width="440"
                   height="660"
                   alt=""
@@ -581,7 +581,7 @@ export default function BookPromotionPage() {
                   <div className="book3d__back" />
                   <Image
                     className="book3d__cover"
-                    src="/assets/images/books/cover-25.webp"
+                    src="/assets/images/books/book-6.png"
                     width="440"
                     height="660"
                     alt={`Cover of HOW BUILD A FUTURE by Robert Wallace, published with ${site.name}`}
@@ -771,7 +771,7 @@ export default function BookPromotionPage() {
                       <span className="pm-post__k">Now available</span>{' '}
                       <Image
                         className="pm-post__cover"
-                        src="/assets/images/books/cover-24.webp"
+                        src="/assets/images/books/cover-24.jpg"
                         width="440"
                         height="660"
                         alt=""
@@ -1075,7 +1075,7 @@ export default function BookPromotionPage() {
                   <div className="book3d__back" />
                   <Image
                     className="book3d__cover"
-                    src="/assets/images/books/cover-18.webp"
+                    src="/assets/images/books/cover-20.jpg"
                     width="440"
                     height="660"
                     alt={`Cover of BENCH PRESS byDAVID REISNER, published with ${site.name}`}
