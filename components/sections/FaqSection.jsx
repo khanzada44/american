@@ -10,28 +10,24 @@ const groups = [
     icon: 'home',
     items: [
       {
-        q: 'I have a book idea but haven’t started writing. Can you help?',
-        a: 'Absolutely! PublishYourBooksToday welcomes authors at every stage of the creative process. You don’t need a finished manuscript to get started. Share your idea, concept, or outline, and our team can discuss book writing and development services to help turn it into a publishable manuscript. Our team can also guide first-time authors through the available publishing options.'
+        q: 'Can PublishYourBooksToday help me turn my manuscript into a bestseller?',
+        a: 'Becoming a bestseller takes more than simply publishing a book; it requires the right preparation, positioning, and promotional strategy. PublishYourBooksToday can first examine your manuscript, genre, target audience, and publishing goals to understand what your book needs to compete in the market. Based on this assessment, we\'ll recommend suitable services and a marketing approach, along with a budget tailored to your book. We\'ll help you understand the steps and investment involved in giving your book a stronger chance of reaching more readers.'
       },
       {
-        q: 'Can your team work with an existing manuscript rather than start from scratch?',
-        a: 'Yes. If your manuscript is already written, you can discuss the editorial and publishing assistance it needs. Whether you need language refinement, structural improvements, or publication preparation, the right service will depend on the condition and requirements of your draft.'
+        q: 'My manuscript is written, but I\'m not sure it\'s ready for publication. What should I do?',
+        a: 'Before investing in publishing, it\'s worth finding out what your manuscript still needs. PublishYourBooksToday can assess the writing, chapter structure, pacing, consistency, and overall presentation to identify areas that may need attention. If the story needs bigger changes, developmental editing may be appropriate. If the content is already well-developed, copy editing or proofreading may be enough. You\'ll have a clearer idea of the work required before moving towards publication.'
       },
       {
-        q: 'Do I need to purchase every service to publish my book?',
-        a: 'Not necessarily. You can inquire about individual services based on your project’s requirements. Some authors need help with writing, while others already have a manuscript and require editing, publishing, or promotional support. Our full-service book publishing solutions cover different stages of the process, while individual requirements can be discussed according to your project scope.'
+        q: 'What will PublishYourBooksToday actually handle, and what will I need to manage myself?',
+        a: 'You don\'t have to coordinate separate writers, editors, designers, and formatting specialists on your own. PublishYourBooksToday can bring these services together under one project, depending on your requirements. We can work on manuscript development, editing, cover design, interior formatting, publishing preparation, and promotional support. You\'ll remain involved in important decisions, review the work at agreed stages, and approve the final materials before publication.'
       },
       {
-        q: 'Who owns the copyright to my finished book?',
-        a: 'Copyright and creative ownership are important considerations for every author. Your ownership arrangements and any applicable service-related rights should be clearly established in your project agreement before work begins. We encourage authors to understand these terms before proceeding with any book publishing arrangement.'
+        q: 'Can I publish my book in paperback and eBook formats without creating everything twice?',
+        a: 'Yes. A manuscript can be prepared for both formats, but each requires its own production setup. PublishYourBooksToday can arrange the interior layout for print, including page dimensions, margins, typography, and print-ready files, while also preparing an eBook version with a layout suited to digital reading devices. We can also help with the cover files and publishing requirements for your selected platforms, so readers can access your book in the formats you choose.'
       },
       {
-        q: 'Can I publish a book in any genre with PublishYourBooksToday?',
-        a: 'You can share your book’s genre, subject, and intended readership when submitting your inquiry. This helps us understand the nature of your project and determine whether our requested services align with its requirements.'
-      },
-      {
-        q: 'What information should I provide when requesting a quote?',
-        a: 'Start with your book’s genre, approximate word count, current manuscript status, and the services you’re considering. If you have a completed draft or a clear project outline, that information can also help establish the scope of work and the publishing assistance required.'
+        q: 'My book is published, but how do I get people to discover it and actually buy it?',
+        a: 'A book listing alone doesn\'t create demand. Readers need opportunities to come across your title, learn what it\'s about, and find a reason to explore it. PublishYourBooksToday can help develop a promotional approach around your book through author websites, social media marketing, podcast appearances, TV interviews, billboard campaigns, and book fair exposure. We can discuss which opportunities make sense for your genre, audience, and budget, rather than suggesting the same marketing package for every author.'
       }
     ],
   },
