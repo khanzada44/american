@@ -1107,7 +1107,7 @@ export default function BookVideoPage() {
             <p className="bv-credits__end" data-reveal="">
               {'Produced by '}
               <b>{site.name}</b>
-              {' · Houston, TX'}
+              {' · Figueroa, LA'}
             </p>
           </div>
         </section>

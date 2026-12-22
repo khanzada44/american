@@ -146,7 +146,7 @@ export default function AboutPage() {
                     <b>Plate I</b>
                     The shelf, in afternoon light
                   </span>{' '}
-                  <span className="ab-meta ab-meta--r">{`${site.name} · Houston, TX`}</span>
+                  <span className="ab-meta ab-meta--r">{`${site.name} · 605 S Figueroa, LA`}</span>
                 </figcaption>
               </figure>
               <div className="ab-who__copy">
@@ -175,7 +175,7 @@ export default function AboutPage() {
                   </div>
                   <div>
                     <dt>Where we are</dt>
-                    <dd>700 Smith St, Houston, TX, United States</dd>
+                    <dd>605 S Figueroa, Los Angeles, CA 90017</dd>
                   </div>
                 </dl>
               </div>
